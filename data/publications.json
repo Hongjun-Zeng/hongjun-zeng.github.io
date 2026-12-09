@@ -72,7 +72,14 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 3
+    "display_order": 3,
+    "featured": {
+      "heading_zh": "多重市场不确定性下的金融科技股票指数预测",
+      "heading_en": "Forecasting FinTech stock index under multiple market uncertainties",
+      "authorship_en": "First author",
+      "authorship_zh": "第一作者",
+      "order": 6
+    }
   },
   {
     "id": "R015",
@@ -97,7 +104,14 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 3,
-    "display_order": 4
+    "display_order": 4,
+    "featured": {
+      "heading_zh": "从校园到董事会：校友网络如何影响企业漂绿",
+      "heading_en": "From campus to boardroom: how alumni networks impact corporate greenwashing",
+      "authorship_en": "First author",
+      "authorship_zh": "第一作者",
+      "order": 2
+    }
   },
   {
     "id": "R007",
@@ -124,7 +138,7 @@
       "summary_en": "We use market volatility, geopolitical risk and economic policy uncertainty to forecast US corn futures prices. On data spanning 1990–2024, the hybrid model produces more accurate forecasts than the benchmarks in the study.",
       "authorship_zh": "共同第一作者、共同通讯作者（按姓氏字母排序，署名第四）",
       "authorship_en": "Equal first author and co-corresponding author (listed fourth in alphabetical order)",
-      "order": 3
+      "order": 7
     },
     "display_year": 2026,
     "authorship_group": 1,
@@ -156,7 +170,14 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 6
+    "display_order": 6,
+    "featured": {
+      "heading_zh": "温室气体排放与清洁能源市场之间的风险传导",
+      "heading_en": "Risk transmission between greenhouse gas emissions and clean energy market",
+      "authorship_en": "First author",
+      "authorship_zh": "第一作者",
+      "order": 1
+    }
   },
   {
     "id": "R022",
@@ -179,7 +200,14 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 7
+    "display_order": 7,
+    "featured": {
+      "heading_zh": "生物多样性风险对美国农产品期货市场的影响",
+      "heading_en": "The Impact of Biodiversity Risk on US Agricultural Futures Markets",
+      "authorship_en": "First author",
+      "authorship_zh": "第一作者",
+      "order": 4
+    }
   },
   {
     "id": "R030",
@@ -544,7 +572,14 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 3,
-    "display_order": 22
+    "display_order": 22,
+    "featured": {
+      "heading_zh": "生物多样性对高科技股票的影响：不同时间尺度与市场条件",
+      "heading_en": "The Green Frequency: How Biodiversity Impacts High‐Tech Stocks Across Time Scales and Market Conditions",
+      "authorship_en": "Corresponding author",
+      "authorship_zh": "通讯作者",
+      "order": 3
+    }
   },
   {
     "id": "R024",
@@ -1030,7 +1065,7 @@
       "summary_en": "Spillovers between US climate policy uncertainty and grain markets are stronger in the tails of the distribution. The relationship also varies over time and across investment horizons.",
       "authorship_zh": "第一作者",
       "authorship_en": "First author",
-      "order": 1
+      "order": 5
     },
     "display_year": 2025,
     "authorship_group": 1,
@@ -1064,7 +1099,7 @@
       "summary_en": "Volatility spillovers between green finance indices and six large US technology stocks strengthen in the tails. In the sample, Microsoft is a net transmitter of risk and Apple is a net recipient.",
       "authorship_zh": "第一作者",
       "authorship_en": "First author",
-      "order": 2
+      "order": 9
     },
     "display_year": 2025,
     "authorship_group": 1,
@@ -1320,7 +1355,14 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 3,
-    "display_order": 52
+    "display_order": 52,
+    "featured": {
+      "heading_zh": "多重不确定性下的黄金价格预测：基于 WTC-LSTM 框架与 ASSA 改进的 NSTformer",
+      "heading_en": "A new paradigm for gold price forecasting: ASSA-improved NSTformer in a WTC-LSTM framework integrating multiple uncertainty",
+      "authorship_en": "Corresponding author",
+      "authorship_zh": "通讯作者",
+      "order": 8
+    }
   },
   {
     "id": "R062",

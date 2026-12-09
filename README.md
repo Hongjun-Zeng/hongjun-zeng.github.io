@@ -11,7 +11,7 @@ English home at `/`, Chinese home at `/zh/`. The research pages are `/research/`
 | Shared CV download | `static/files/CV_Hongjun_Zeng.pdf` |
 | Portrait | `static/images/portrait.webp` |
 
-Keep `display_order` numeric and unique. Set the year heading with `display_year`. Set `featured.order` and bilingual headings and summaries on the three featured records. Replace the CV with the final PDF. The editable TeX source stays in the local materials folder.
+Keep `display_order` numeric and unique. Set the year heading with `display_year`. Set `featured.order`, bilingual headings and author roles on featured records. Add bilingual summaries when available. Replace the CV with the final PDF. The editable TeX source stays in the local materials folder.
 
 Use Hugo 0.170.1. Run `hugo server` for preview or `hugo --minify` for a production build. A push to the branch named in `.github/workflows/hugo.yml` builds and deploys the site to GitHub Pages. The workflow also supports manual runs.
 

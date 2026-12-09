@@ -17,6 +17,6 @@
     {{ if eq $p.first_authorship "equal first" }}{{ $roles = $roles | append (cond $zh "共同第一作者" "Equal first author") }}{{ end }}
     {{ if $p.corresponding_authorship }}{{ $roles = $roles | append (cond $zh "通讯作者" "Corresponding author") }}{{ end }}
     {{ with $roles }}<span class="role">{{ delimit . (cond $zh "、" ", ") }}</span>{{ end }}
-    {{ with $p.featured }}<p class="work-summary">{{ index . (print "summary_" $.lang) }}</p>{{ end }}
+    {{ with $p.featured }}{{ with index . (print "summary_" $.lang) }}<p class="work-summary">{{ . }}</p>{{ end }}{{ end }}
   {{ end }}
 </li>
