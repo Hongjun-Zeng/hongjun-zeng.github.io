@@ -28,7 +28,7 @@
 <section aria-labelledby="selected">
   <h2 id="selected">{{ cond $zh "代表作" "Selected publications" }}</h2>
   <ul class="papers">
-    {{ range sort (where hugo.Data.publications "featured" "!=" nil) "featured.order" }}
+    {{ range sort (where hugo.Data.publications "featured.order" "!=" nil) "featured.order" }}
       {{ partial "paper.html" (dict "paper" . "lang" $lang "home" true) }}
     {{ end }}
   </ul>

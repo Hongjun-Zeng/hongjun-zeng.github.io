@@ -1098,8 +1098,7 @@
       "summary_zh": "绿色金融指数与六只美国大型科技股之间的波动溢出在极端行情下更强。样本中，微软是风险的净输出方，苹果是净接收方。",
       "summary_en": "Volatility spillovers between green finance indices and six large US technology stocks strengthen in the tails. In the sample, Microsoft is a net transmitter of risk and Apple is a net recipient.",
       "authorship_zh": "第一作者",
-      "authorship_en": "First author",
-      "order": 9
+      "authorship_en": "First author"
     },
     "display_year": 2025,
     "authorship_group": 1,
@@ -1232,7 +1231,12 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 47
+    "display_order": 47,
+    "featured": {
+      "heading_en": "Forecasting Volatility of Australian Stock Market Applying WTC‐DCA‐Informer Framework",
+      "authorship_en": "First author",
+      "order": 9
+    }
   },
   {
     "id": "R076",
