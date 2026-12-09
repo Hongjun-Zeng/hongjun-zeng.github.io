@@ -1130,7 +1130,12 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 43
+    "display_order": 43,
+    "featured": {
+      "heading_en": "Transitioning to Sustainability: Dynamic Spillovers Between Sustainability Indices and Chinese Stock Market",
+      "authorship_en": "First author",
+      "order": 9
+    }
   },
   {
     "id": "R042",
@@ -1231,12 +1236,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 47,
-    "featured": {
-      "heading_en": "Forecasting Volatility of Australian Stock Market Applying WTC‐DCA‐Informer Framework",
-      "authorship_en": "First author",
-      "order": 9
-    }
+    "display_order": 47
   },
   {
     "id": "R076",
