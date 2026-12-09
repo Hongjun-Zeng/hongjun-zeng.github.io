@@ -1,0 +1,22 @@
+[
+  {
+    "funder_en": "Fundamental Research Funds for the Central Universities",
+    "funder_zh": "中央高校基本科研业务费专项资金",
+    "number": "SKYC2026015",
+    "currency": "CNY",
+    "amount": 20000,
+    "award_month": "2026-04",
+    "status": "awarded",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0278431926003841#gs1"
+  },
+  {
+    "funder_en": "National Natural Science Foundation of China",
+    "funder_zh": "国家自然科学基金",
+    "number": "72603143",
+    "currency": "CNY",
+    "amount": 300000,
+    "award_month": "2027-01",
+    "status": "awarded",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0278431926003841#spnsr1"
+  }
+]

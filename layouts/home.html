@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $p := hugo.Data.profile }}
+{{ $lang := .Lang }}{{ $zh := eq $lang "zh" }}
+<section class="intro">
+  <div class="identity">
+    <p class="eyebrow">{{ index $p (print "title_" $lang) }}</p>
+    <h1>{{ index $p (print "name_" $lang) }}</h1>
+    <p class="affiliation">{{ index $p (print "affiliation_" $lang) }}</p>
+    <div class="bio">{{ .Content }}</div>
+    <div class="actions">
+      <a class="button" href="/files/CV_Hongjun_Zeng.pdf" download>{{ cond $zh "下载简历" "Download CV" }} <span aria-hidden="true">↓</span></a>
+      <a href="mailto:{{ $p.email }}">{{ $p.email }}</a>
+    </div>
+    <div class="links"><a href="{{ $p.orcid }}">ORCID</a><a href="{{ $p.google_scholar }}">Google Scholar</a><a href="{{ index $p (print "faculty_page_" $lang) }}">{{ cond $zh "学院主页" "Faculty profile" }}</a></div>
+  </div>
+  <figure><img src="/images/portrait.webp" width="360" height="465" alt="{{ index $p.portrait (print "alt_" $lang) }}"></figure>
+</section>
+<section class="featured">
+  <div class="section-head"><h2>{{ cond $zh "代表作" "Selected research" }}</h2>
+    {{ with .Site.GetPage "/research" }}<a href="{{ .RelPermalink }}">{{ cond $zh "全部研究成果" "All research" }} →</a>{{ end }}
+  </div>
+  {{ range sort (where hugo.Data.publications "featured" "!=" nil) "featured.order" }}
+  <article class="feature" data-doi="{{ .doi }}">
+    <div class="journal"><i>{{ .journal }}</i><br>{{ .display_year }}</div>
+    <div><h3><a href="{{ .url }}">{{ index .featured (print "heading_" $lang) }}</a></h3>
+      <p>{{ index .featured (print "summary_" $lang) }}</p>
+      <small>{{ index .featured (print "authorship_" $lang) }}</small></div>
+  </article>
+  {{ end }}
+</section>
+{{ end }}
