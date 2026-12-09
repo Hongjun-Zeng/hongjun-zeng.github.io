@@ -1,3 +1,0 @@
-I am an Associate Professor in the Department of Finance, College of Finance, at Nanjing Agricultural University. I received my PhD in Finance from RMIT University in 2025.
-
-I study how risk travels across financial markets during extreme price movements. I use quantile and time–frequency methods to examine how climate policy uncertainty relates to grain markets and how volatility spreads between green financial assets and technology stocks. In related work, I study whether measures of market volatility, geopolitical risk and economic policy uncertainty improve forecasts of corn futures prices.

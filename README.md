@@ -4,7 +4,7 @@ English home at `/`, Chinese home at `/zh/`. The research pages are `/research/`
 
 | Content | File |
 | --- | --- |
-| English and Chinese biographies | `content/_index.en.md`, `content/_index.zh.md` |
+| Research interests in both languages | `data/research_interests.json` |
 | Name, title, affiliation, contact, academic profiles, portrait alt text | `data/profile.json` |
 | Publications in both languages | `data/publications.json` |
 | Grants in both languages | `data/grants.json` |

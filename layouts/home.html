@@ -17,10 +17,6 @@
     {{ range .Translations }}<a class="language" href="{{ .RelPermalink }}" lang="{{ .Site.Language.Locale }}" hreflang="{{ .Site.Language.Locale }}">{{ .Site.Language.Label }}</a>{{ end }}
   </nav>
 </header>
-<section aria-labelledby="about">
-  <h2 id="about">{{ cond $zh "个人简介" "About me" }}</h2>
-  <div class="biography">{{ .Content }}</div>
-</section>
 <section aria-labelledby="interests">
   <h2 id="interests">{{ cond $zh "研究方向" "Research interests" }}</h2>
   <p>{{ delimit (index hugo.Data.research_interests $lang) (cond $zh "、" ", ") }}{{ cond $zh "。" "." }}</p>
