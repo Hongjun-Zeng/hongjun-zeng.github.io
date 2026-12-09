@@ -9,7 +9,7 @@ Homepage at `/`. Research page at `/research/`.
 | Publications | `data/publications.json` |
 | Grants | `data/grants.json` |
 | CV download | `static/files/CV_Hongjun_Zeng.pdf` |
-| Portrait | `static/images/portrait.webp` |
+| Portrait | `static/images/portrait.jpg` |
 
 Keep `display_order` numeric and unique. Set the year heading with `display_year`. Set `featured.order`, headings and author roles on featured records. Add summaries when available. Replace the CV with the final PDF. The editable TeX source stays in the local materials folder.
 

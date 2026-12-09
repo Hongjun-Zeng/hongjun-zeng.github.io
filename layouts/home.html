@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $p := hugo.Data.profile }}{{ $lang := .Lang }}{{ $zh := eq $lang "zh" }}
 <header class="profile">
-  <img class="portrait" src="/images/portrait.webp" width="360" height="465" alt="{{ index $p.portrait (print "alt_" $lang) }}">
+  <img class="portrait" src="{{ $p.portrait.source }}" width="523" height="676" alt="{{ index $p.portrait (print "alt_" $lang) }}">
   <div class="identity">
     <h1>{{ index $p (print "name_" $lang) }} <span class="other-name" lang="{{ cond $zh "en" "zh-CN" }}">({{ cond $zh $p.name_en $p.name_zh }})</span></h1>
     <p class="position">{{ index $p (print "title_" $lang) }}</p>
