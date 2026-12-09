@@ -8,8 +8,3 @@ locale = "en"
 label = "English"
 weight = 1
 title = "Hongjun Zeng"
-[languages.zh]
-locale = "zh-CN"
-label = "中文"
-weight = 2
-title = "曾泓竣"
