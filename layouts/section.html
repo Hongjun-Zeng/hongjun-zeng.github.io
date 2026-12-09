@@ -2,32 +2,23 @@
 {{ $lang := .Lang }}{{ $zh := eq $lang "zh" }}
 {{ $papers := sort hugo.Data.publications "display_order" "asc" }}
 {{ $years := slice }}{{ range $papers }}{{ $years = $years | append .display_year }}{{ end }}{{ $years = uniq $years }}
-<div class="research-title"><h1>{{ .Title }}</h1>
-<nav class="section-links" aria-label="{{ cond $zh "本页栏目" "Page sections" }}"><a href="#publications">{{ cond $zh "论文" "Publications" }}</a><a href="#grants">{{ cond $zh "科研项目" "Research Grants" }}</a></nav></div>
-<section id="publications">
-  <div class="section-head"><h2>{{ cond $zh "论文" "Publications" }}</h2><span class="count">{{ len $papers }} {{ cond $zh "篇" "articles" }}</span></div>
-  <nav class="years" aria-label="{{ cond $zh "按年份跳转" "Jump to year" }}">{{ range $years }}<a href="#year-{{ . }}">{{ . }}</a>{{ end }}</nav>
-  {{ range $year := $years }}
-  <section class="year-block" id="year-{{ . }}"><h3>{{ . }}</h3><div>
-    {{ range where $papers "display_year" $year }}
-    <article class="paper" data-doi="{{ .doi }}">
-      <h4><a href="{{ .url }}">{{ .title }}</a></h4>
-      <p class="authors">{{ range $i, $author := .authors }}{{ if $i }}, {{ end }}{{ if eq $author "Hongjun Zeng" }}<strong>{{ . }}</strong>{{ else }}{{ . }}{{ end }}{{ end }}</p>
-      <p><i>{{ .journal }}</i>{{ with .volume }}, {{ . }}{{ end }}{{ with .issue }}({{ . }}){{ end }}{{ with .pages_or_article }}, {{ . }}{{ end }}{{ if eq .status "forthcoming" }} · {{ cond $zh "即将刊出（forthcoming）" "forthcoming" }}{{ end }}</p>
-      {{ if eq .status "assigned_future_issue" }}<p>{{ cond $zh "已分配至 2027 年 2 月刊期。" .note }}</p>{{ end }}
-      {{ $roles := slice }}
-      {{ if eq .first_authorship "first" }}{{ $roles = $roles | append (cond $zh "第一作者" "First author") }}{{ end }}
-      {{ if eq .first_authorship "equal first" }}{{ $roles = $roles | append (cond $zh "共同第一作者" "Equal first author") }}{{ end }}
-      {{ if .corresponding_authorship }}{{ $roles = $roles | append (cond $zh "通讯作者" "Corresponding author") }}{{ end }}
-      <small>{{ with $roles }}{{ delimit . " · " }} <span aria-hidden="true">/</span> {{ end }}DOI {{ .doi }}</small>
-    </article>
-    {{ end }}</div>
+<header class="research-header">
+  <h1>{{ .Title }}</h1>
+  <nav class="links" aria-label="{{ cond $zh "研究页导航" "Research page navigation" }}">
+    <a href="{{ .Site.Home.RelPermalink }}">{{ if $zh }}曾泓竣主页{{ else }}Hongjun Zeng’s homepage{{ end }}</a>
+    <a href="/files/CV_Hongjun_Zeng.pdf" download>{{ cond $zh "简历（PDF）" "CV (PDF)" }}</a>
+    <a href="#grants">{{ cond $zh "科研项目" "Research grants" }}</a>
+    {{ range .Translations }}<a class="language" href="{{ .RelPermalink }}" lang="{{ .Site.Language.Locale }}" hreflang="{{ .Site.Language.Locale }}">{{ .Site.Language.Label }}</a>{{ end }}
+  </nav>
+</header>
+<section aria-labelledby="publications">
+  <h2 id="publications">{{ cond $zh "论文" "Publications" }}</h2>
+  <nav class="links year-links" aria-label="{{ cond $zh "按年份跳转" "Jump to publication year" }}">{{ range $years }}<a href="#year-{{ . }}">{{ . }}</a>{{ end }}</nav>
+  {{ range $year := $years }}<section class="year-group" aria-labelledby="year-{{ . }}">
+    <h3 id="year-{{ . }}">{{ . }}</h3>
+    <ul class="papers">{{ range where $papers "display_year" $year }}{{ partial "paper.html" (dict "paper" . "lang" $lang "home" false) }}{{ end }}</ul>
   </section>{{ end }}
 </section>
-<section id="grants"><div class="section-head"><h2>{{ cond $zh "科研项目" "Research Grants" }}</h2></div>
-{{ range hugo.Data.grants }}{{ $date := time.AsTime (print .award_month "-01") }}
-<article class="grant"><h3>{{ index . (print "funder_" $lang) }}</h3>
-<p><a href="{{ .url }}">{{ .number }}</a> · {{ if $zh }}人民币 {{ lang.FormatNumberCustom 0 .amount }} 元{{ else }}CNY {{ lang.FormatNumberCustom 0 .amount }}{{ end }}</p>
-<p>{{ if $zh }}获批日期：{{ $date.Format "2006 年 1 月" }}{{ else }}Award date: {{ $date.Format "January 2006" }}{{ end }}</p></article>
-{{ end }}</section>
+{{ partial "grants.html" . }}
+<p class="back"><a href="#top">{{ cond $zh "返回顶部" "Back to top" }}</a></p>
 {{ end }}

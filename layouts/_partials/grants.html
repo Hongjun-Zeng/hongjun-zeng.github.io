@@ -1,0 +1,10 @@
+{{ $lang := .Lang }}{{ $zh := eq $lang "zh" }}
+<section aria-labelledby="grants">
+  <h2 id="grants">{{ cond $zh "科研项目" "Research grants" }}</h2>
+  <ul class="grant-list">
+    {{ range hugo.Data.grants }}
+    {{ $date := time.AsTime (print .award_month "-01") }}
+    <li>{{ index . (print "funder_" $lang) }}{{ cond $zh "，项目编号 " ", grant no. " }}<a href="{{ .url }}">{{ .number }}</a>{{ if $zh }}，人民币 {{ lang.FormatNumberCustom 0 .amount }} 元。获批日期：{{ $date.Format "2006 年 1 月" }}。{{ else }}, CNY {{ lang.FormatNumberCustom 0 .amount }}. Award date: {{ $date.Format "January 2006" }}.{{ end }}</li>
+    {{ end }}
+  </ul>
+</section>

@@ -1,0 +1,22 @@
+{{ $p := .paper }}{{ $zh := eq .lang "zh" }}
+<li class="paper" data-doi="{{ $p.doi }}">
+  {{ if and .home $zh }}<span class="paper-title">{{ $p.featured.heading_zh }}</span>{{ else }}<span class="paper-title" lang="en">{{ $p.title }}</span>{{ end }}
+  <a class="article-link" href="{{ $p.url }}" aria-label="{{ cond $zh "打开论文" "Open article" }}: {{ $p.title }}">[{{ if eq $p.status "forthcoming" }}{{ cond $zh "出版社" "Publisher" }}{{ else }}DOI{{ end }}]</a>
+  <div class="citation">
+    {{ if and .home $zh }}<span lang="en">{{ $p.title }}.</span>{{ end }}
+    <span lang="en">{{ range $i, $name := $p.authors }}{{ if $i }}, {{ end }}{{ if eq $name hugo.Data.profile.name_en }}<strong>{{ $name }}</strong>{{ else }}{{ $name }}{{ end }}{{ end }}.</span>
+    <cite lang="en">{{ $p.journal }}</cite>{{ with $p.volume }}, {{ . }}{{ end }}{{ with $p.issue }}({{ . }}){{ end }}{{ with $p.pages_or_article }}, {{ . }}{{ end }}{{ with $p.year }} ({{ . }}){{ end }}.
+  </div>
+  {{ if eq $p.status "forthcoming" }}<p class="note">{{ cond $zh "即将刊出（forthcoming）。" "Forthcoming." }}</p>{{ end }}
+  {{ if eq $p.status "assigned_future_issue" }}<p class="note">{{ cond $zh "已编入 2027 年 2 月刊。" $p.note }}</p>{{ end }}
+  {{ if .home }}
+    {{ if $zh }}<span class="role">{{ $p.featured.authorship_zh }}</span>{{ else }}<span class="role">{{ $p.featured.authorship_en }}</span>{{ end }}
+  {{ else }}
+    {{ $roles := slice }}
+    {{ if eq $p.first_authorship "first" }}{{ $roles = $roles | append (cond $zh "第一作者" "First author") }}{{ end }}
+    {{ if eq $p.first_authorship "equal first" }}{{ $roles = $roles | append (cond $zh "共同第一作者" "Equal first author") }}{{ end }}
+    {{ if $p.corresponding_authorship }}{{ $roles = $roles | append (cond $zh "通讯作者" "Corresponding author") }}{{ end }}
+    {{ with $roles }}<span class="role">{{ delimit . (cond $zh "、" ", ") }}</span>{{ end }}
+    {{ with $p.featured }}<p class="work-summary">{{ index . (print "summary_" $.lang) }}</p>{{ end }}
+  {{ end }}
+</li>

@@ -6,21 +6,11 @@
   <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ .Site.Title }}</title>
   <link rel="canonical" href="{{ .Permalink }}">
   {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Site.Language.Locale }}" href="{{ .Permalink }}">{{ end }}
-  {{ $styles := slice (resources.Get "css/reset.css") (resources.Get "css/theme-vars.css") (resources.Get "css/main.css") (resources.Get "css/site.css") | resources.Concat "css/academic.css" | minify | fingerprint }}
-  <link rel="stylesheet" href="{{ $styles.RelPermalink }}">
+  {{ $css := resources.Get "css/site.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
 <body id="top">
-  {{ $zh := eq .Lang "zh" }}
-  <header><div class="bar">
-    <a class="brand" href="{{ .Site.Home.RelPermalink }}"><span class="seal" aria-hidden="true">hz</span>{{ .Site.Title }}</a>
-    <nav aria-label="{{ cond $zh "主导航" "Main navigation" }}">
-      <a href="{{ .Site.Home.RelPermalink }}" {{ if .IsHome }}aria-current="page"{{ end }}>{{ cond $zh "首页" "Home" }}</a>
-      {{ with .Site.GetPage "/research" }}<a href="{{ .RelPermalink }}" {{ if not $.IsHome }}aria-current="page"{{ end }}>{{ .Title }}</a>{{ end }}
-      <a download href="/files/CV_Hongjun_Zeng.pdf">{{ cond $zh "下载简历" "CV" }}</a>
-      {{ range .Translations }}<a class="language" lang="{{ .Lang }}" hreflang="{{ .Lang }}" href="{{ .RelPermalink }}">{{ .Site.Language.Label }}</a>{{ end }}
-    </nav>
-  </div></header>
-  <main class="main">{{ block "main" . }}{{ end }}</main>
-  <footer><span>{{ .Site.Title }}</span><a href="#top">{{ cond $zh "返回顶部" "Back to top" }} ↑</a></footer>
+  <a class="skip" href="#main">{{ if eq .Lang "zh" }}跳至正文{{ else }}Skip to content{{ end }}</a>
+  <main class="document" id="main" tabindex="-1">{{ block "main" . }}{{ end }}</main>
 </body>
 </html>

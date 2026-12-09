@@ -1,31 +1,38 @@
 {{ define "main" }}
-{{ $p := hugo.Data.profile }}
-{{ $lang := .Lang }}{{ $zh := eq $lang "zh" }}
-<section class="intro">
+{{ $p := hugo.Data.profile }}{{ $lang := .Lang }}{{ $zh := eq $lang "zh" }}
+<header class="profile">
+  <img class="portrait" src="/images/portrait.webp" width="360" height="465" alt="{{ index $p.portrait (print "alt_" $lang) }}">
   <div class="identity">
-    <p class="eyebrow">{{ index $p (print "title_" $lang) }}</p>
-    <h1>{{ index $p (print "name_" $lang) }}</h1>
-    <p class="affiliation">{{ index $p (print "affiliation_" $lang) }}</p>
-    <div class="bio">{{ .Content }}</div>
-    <div class="actions">
-      <a class="button" href="/files/CV_Hongjun_Zeng.pdf" download>{{ cond $zh "下载简历" "Download CV" }} <span aria-hidden="true">↓</span></a>
-      <a href="mailto:{{ $p.email }}">{{ $p.email }}</a>
-    </div>
-    <div class="links"><a href="{{ $p.orcid }}">ORCID</a><a href="{{ $p.google_scholar }}">Google Scholar</a><a href="{{ index $p (print "faculty_page_" $lang) }}">{{ cond $zh "学院主页" "Faculty profile" }}</a></div>
+    <h1>{{ index $p (print "name_" $lang) }} <span class="other-name" lang="{{ cond $zh "en" "zh-CN" }}">({{ cond $zh $p.name_en $p.name_zh }})</span></h1>
+    <p class="position">{{ index $p (print "title_" $lang) }}</p>
+    <p>{{ index $p (print "affiliation_" $lang) }}</p>
+    <p><a class="email" href="mailto:{{ $p.email }}">{{ $p.email }}</a></p>
   </div>
-  <figure><img src="/images/portrait.webp" width="360" height="465" alt="{{ index $p.portrait (print "alt_" $lang) }}"></figure>
+  <nav class="links profile-links" aria-label="{{ cond $zh "个人主页链接" "Profile links" }}">
+    <a href="/files/CV_Hongjun_Zeng.pdf" download>{{ cond $zh "简历（PDF）" "CV (PDF)" }}</a>
+    <a href="{{ $p.google_scholar }}">Google Scholar</a>
+    <a href="{{ $p.orcid }}">ORCID</a>
+    <a href="{{ index $p (print "faculty_page_" $lang) }}">{{ cond $zh "学院主页" "Faculty page" }}</a>
+    {{ with .Site.GetPage "/research" }}<a href="{{ .RelPermalink }}">{{ cond $zh "研究成果" "Research" }}</a>{{ end }}
+    {{ range .Translations }}<a class="language" href="{{ .RelPermalink }}" lang="{{ .Site.Language.Locale }}" hreflang="{{ .Site.Language.Locale }}">{{ .Site.Language.Label }}</a>{{ end }}
+  </nav>
+</header>
+<section aria-labelledby="about">
+  <h2 id="about">{{ cond $zh "个人简介" "About me" }}</h2>
+  <div class="biography">{{ .Content }}</div>
 </section>
-<section class="featured">
-  <div class="section-head"><h2>{{ cond $zh "代表作" "Selected research" }}</h2>
-    {{ with .Site.GetPage "/research" }}<a href="{{ .RelPermalink }}">{{ cond $zh "全部研究成果" "All research" }} →</a>{{ end }}
-  </div>
-  {{ range sort (where hugo.Data.publications "featured" "!=" nil) "featured.order" }}
-  <article class="feature" data-doi="{{ .doi }}">
-    <div class="journal"><i>{{ .journal }}</i><br>{{ .display_year }}</div>
-    <div><h3><a href="{{ .url }}">{{ index .featured (print "heading_" $lang) }}</a></h3>
-      <p>{{ index .featured (print "summary_" $lang) }}</p>
-      <small>{{ index .featured (print "authorship_" $lang) }}</small></div>
-  </article>
-  {{ end }}
+<section aria-labelledby="interests">
+  <h2 id="interests">{{ cond $zh "研究方向" "Research interests" }}</h2>
+  <p>{{ delimit (index hugo.Data.research_interests $lang) (cond $zh "、" ", ") }}{{ cond $zh "。" "." }}</p>
 </section>
+<section aria-labelledby="selected">
+  <h2 id="selected">{{ cond $zh "代表作" "Selected publications" }}</h2>
+  <ul class="papers">
+    {{ range sort (where hugo.Data.publications "featured" "!=" nil) "featured.order" }}
+      {{ partial "paper.html" (dict "paper" . "lang" $lang "home" true) }}
+    {{ end }}
+  </ul>
+  {{ with .Site.GetPage "/research" }}<p><a class="all-works" href="{{ .RelPermalink }}#publications">{{ cond $zh "查看全部论文" "Full list of publications" }}</a></p>{{ end }}
+</section>
+{{ partial "grants.html" . }}
 {{ end }}
