@@ -280,6 +280,31 @@
     "display_order": 10
   },
   {
+    "id": "R094",
+    "title": "Forecasting Bitcoin Futures Prices Under Multiple Uncertainties Using a Hybrid Deep Learning Model",
+    "authors": [
+      "Hongjun Zeng",
+      "Mohammad Zoynul Abedin",
+      "Petr Hajek",
+      "Ran Wu"
+    ],
+    "journal": "Journal of Forecasting",
+    "year": 2026,
+    "volume": "",
+    "issue": "",
+    "pages_or_article": "",
+    "published_online": "2026-12-13",
+    "doi": "10.1002/for.70244",
+    "url": "https://doi.org/10.1002/for.70244",
+    "status": "published",
+    "display_year": 2026,
+    "authorship_group": 2,
+    "first_authorship": "first",
+    "corresponding_authorship": false,
+    "ajg_2024": 2,
+    "display_order": 11
+  },
+  {
     "id": "R070",
     "title": "Risk transmission and diversification strategies between US real estate investment trusts (REITs) and green finance indices",
     "authors": [
@@ -299,7 +324,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 1,
-    "display_order": 11
+    "display_order": 12
   },
   {
     "id": "R014",
@@ -325,7 +350,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 12
+    "display_order": 13
   },
   {
     "id": "R020",
@@ -350,7 +375,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 13
+    "display_order": 14
   },
   {
     "id": "R037",
@@ -375,7 +400,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": null,
-    "display_order": 14
+    "display_order": 15
   },
   {
     "id": "R043",
@@ -400,7 +425,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 2,
-    "display_order": 15
+    "display_order": 16
   },
   {
     "id": "R093",
@@ -425,7 +450,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 1,
-    "display_order": 16
+    "display_order": 17
   },
   {
     "id": "R060",
@@ -451,7 +476,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": null,
-    "display_order": 17
+    "display_order": 18
   },
   {
     "id": "R040",
@@ -476,7 +501,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 2,
-    "display_order": 18
+    "display_order": 19
   },
   {
     "id": "R031",
@@ -500,7 +525,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 1,
-    "display_order": 19
+    "display_order": 20
   },
   {
     "id": "R016",
@@ -524,7 +549,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 1,
-    "display_order": 20
+    "display_order": 21
   },
   {
     "id": "R002",
@@ -548,7 +573,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 1,
-    "display_order": 21
+    "display_order": 22
   },
   {
     "id": "R012",
@@ -572,7 +597,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 3,
-    "display_order": 22,
+    "display_order": 23,
     "featured": {
       "heading_zh": "生物多样性对高科技股票的影响：不同时间尺度与市场条件",
       "heading_en": "The Green Frequency: How Biodiversity Impacts High‐Tech Stocks Across Time Scales and Market Conditions",
@@ -605,7 +630,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 23
+    "display_order": 24
   },
   {
     "id": "R018",
@@ -631,7 +656,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 24
+    "display_order": 25
   },
   {
     "id": "R010",
@@ -657,7 +682,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 25
+    "display_order": 26
   },
   {
     "id": "R008",
@@ -682,7 +707,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 26
+    "display_order": 27
   },
   {
     "id": "R006",
@@ -707,7 +732,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 1,
-    "display_order": 27
+    "display_order": 28
   },
   {
     "id": "R004",
@@ -732,7 +757,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 28
+    "display_order": 29
   },
   {
     "id": "R009",
@@ -757,7 +782,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 1,
-    "display_order": 29
+    "display_order": 30
   },
   {
     "id": "R025",
@@ -783,7 +808,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 1,
-    "display_order": 30
+    "display_order": 31
   },
   {
     "id": "R019",
@@ -808,7 +833,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 31
+    "display_order": 32
   },
   {
     "id": "R023",
@@ -833,7 +858,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 32
+    "display_order": 33
   },
   {
     "id": "R011",
@@ -858,7 +883,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 33
+    "display_order": 34
   },
   {
     "id": "R056",
@@ -885,7 +910,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 34
+    "display_order": 35
   },
   {
     "id": "R029",
@@ -911,7 +936,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 35
+    "display_order": 36
   },
   {
     "id": "R051",
@@ -936,7 +961,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 36
+    "display_order": 37
   },
   {
     "id": "R059",
@@ -961,7 +986,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 37
+    "display_order": 38
   },
   {
     "id": "R028",
@@ -986,7 +1011,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 38
+    "display_order": 39
   },
   {
     "id": "R003",
@@ -1012,7 +1037,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 39
+    "display_order": 40
   },
   {
     "id": "R017",
@@ -1038,7 +1063,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 40
+    "display_order": 41
   },
   {
     "id": "R057",
@@ -1072,7 +1097,7 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 41
+    "display_order": 42
   },
   {
     "id": "R066",
@@ -1105,7 +1130,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 3,
-    "display_order": 42
+    "display_order": 43
   },
   {
     "id": "R050",
@@ -1130,7 +1155,7 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 43,
+    "display_order": 44,
     "featured": {
       "heading_en": "Transitioning to Sustainability: Dynamic Spillovers Between Sustainability Indices and Chinese Stock Market",
       "authorship_en": "First author",
@@ -1160,7 +1185,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 44
+    "display_order": 45
   },
   {
     "id": "R073",
@@ -1186,7 +1211,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 45
+    "display_order": 46
   },
   {
     "id": "R063",
@@ -1211,7 +1236,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 46
+    "display_order": 47
   },
   {
     "id": "R058",
@@ -1236,7 +1261,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 47
+    "display_order": 48
   },
   {
     "id": "R076",
@@ -1260,7 +1285,7 @@
     "first_authorship": "first",
     "corresponding_authorship": true,
     "ajg_2024": 2,
-    "display_order": 48
+    "display_order": 49
   },
   {
     "id": "R071",
@@ -1284,7 +1309,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 49
+    "display_order": 50
   },
   {
     "id": "R055",
@@ -1310,7 +1335,7 @@
     "first_authorship": "equal first",
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 50
+    "display_order": 51
   },
   {
     "id": "R039",
@@ -1335,7 +1360,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 51
+    "display_order": 52
   },
   {
     "id": "R034",
@@ -1359,7 +1384,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 3,
-    "display_order": 52,
+    "display_order": 53,
     "featured": {
       "heading_zh": "多重不确定性下的黄金价格预测：基于 WTC-LSTM 框架与 ASSA 改进的 NSTformer",
       "heading_en": "A new paradigm for gold price forecasting: ASSA-improved NSTformer in a WTC-LSTM framework integrating multiple uncertainty",
@@ -1391,7 +1416,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": null,
-    "display_order": 53
+    "display_order": 54
   },
   {
     "id": "R065",
@@ -1417,7 +1442,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 2,
-    "display_order": 54
+    "display_order": 55
   },
   {
     "id": "R038",
@@ -1442,7 +1467,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 1,
-    "display_order": 55
+    "display_order": 56
   },
   {
     "id": "R053",
@@ -1467,7 +1492,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": null,
-    "display_order": 56
+    "display_order": 57
   },
   {
     "id": "R054",
@@ -1493,7 +1518,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": null,
-    "display_order": 57
+    "display_order": 58
   },
   {
     "id": "R064",
@@ -1518,7 +1543,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 2,
-    "display_order": 58
+    "display_order": 59
   },
   {
     "id": "R047",
@@ -1542,7 +1567,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 2,
-    "display_order": 59
+    "display_order": 60
   },
   {
     "id": "R035",
@@ -1567,7 +1592,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": null,
-    "display_order": 60
+    "display_order": 61
   },
   {
     "id": "R036",
@@ -1592,7 +1617,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 61
+    "display_order": 62
   },
   {
     "id": "R046",
@@ -1617,7 +1642,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 62
+    "display_order": 63
   },
   {
     "id": "R044",
@@ -1643,7 +1668,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 63
+    "display_order": 64
   },
   {
     "id": "R041",
@@ -1668,7 +1693,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 64
+    "display_order": 65
   },
   {
     "id": "R049",
@@ -1693,7 +1718,7 @@
     "first_authorship": null,
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 65
+    "display_order": 66
   },
   {
     "id": "R067",
@@ -1717,7 +1742,7 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 66
+    "display_order": 67
   },
   {
     "id": "R078",
@@ -1742,7 +1767,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 3,
-    "display_order": 67
+    "display_order": 68
   },
   {
     "id": "R069",
@@ -1767,7 +1792,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 68
+    "display_order": 69
   },
   {
     "id": "R077",
@@ -1791,7 +1816,7 @@
     "first_authorship": "first",
     "corresponding_authorship": true,
     "ajg_2024": 2,
-    "display_order": 69
+    "display_order": 70
   },
   {
     "id": "R068",
@@ -1814,7 +1839,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 70
+    "display_order": 71
   },
   {
     "id": "R075",
@@ -1838,7 +1863,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 71
+    "display_order": 72
   },
   {
     "id": "R074",
@@ -1863,7 +1888,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 3,
-    "display_order": 72
+    "display_order": 73
   },
   {
     "id": "R072",
@@ -1889,7 +1914,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 73
+    "display_order": 74
   },
   {
     "id": "R080",
@@ -1913,7 +1938,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 3,
-    "display_order": 74
+    "display_order": 75
   },
   {
     "id": "R081",
@@ -1937,7 +1962,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 75
+    "display_order": 76
   },
   {
     "id": "R085",
@@ -1960,7 +1985,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 76
+    "display_order": 77
   },
   {
     "id": "R084",
@@ -1983,7 +2008,7 @@
     "first_authorship": null,
     "corresponding_authorship": true,
     "ajg_2024": 1,
-    "display_order": 77
+    "display_order": 78
   },
   {
     "id": "R079",
@@ -2008,7 +2033,7 @@
     "first_authorship": null,
     "corresponding_authorship": null,
     "ajg_2024": 1,
-    "display_order": 78
+    "display_order": 79
   },
   {
     "id": "R083",
@@ -2033,7 +2058,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": null,
-    "display_order": 79
+    "display_order": 80
   },
   {
     "id": "R086",
@@ -2056,6 +2081,6 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 1,
-    "display_order": 80
+    "display_order": 81
   }
 ]
