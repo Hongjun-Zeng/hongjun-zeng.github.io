@@ -10,8 +10,9 @@ education:
     dates: September 2015 – March 2020
 awards:
   - name: Award for Outstanding Overseas Study Elite
-    details: September 2024 (USD 6,000)
+    details: China Scholarship Council (CSC) · September 2024 (USD 6,000)
   - name: AISSC HDR Award
+    details: RMIT University
     year: 2024
   - name: RMIT Research Stipend Scholarships
     details: Doctoral scholarship
