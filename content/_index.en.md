@@ -9,9 +9,8 @@ education:
     location: Nanning, China
     dates: September 2015 – March 2020
 awards:
-  - name: Award for Outstanding Self-Funded Students Abroad
-    details: China Scholarship Council (CSC) · 650 recipients worldwide
-    year: 2024
+  - name: Award for Outstanding Overseas Study Elite
+    details: September 2024 (USD 6,000)
   - name: RMIT Research Stipend Scholarships
     details: Doctoral scholarship
     year: 2023

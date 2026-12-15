@@ -41,7 +41,7 @@
     {{ range . }}
     <li>
       <div><strong>{{ .name }}</strong><div class="cv-detail">{{ .details }}</div></div>
-      <time class="cv-date" datetime="{{ .year }}">{{ .year }}</time>
+      {{ with .year }}<time class="cv-date" datetime="{{ . }}">{{ . }}</time>{{ end }}
     </li>
     {{ end }}
   </ul>
