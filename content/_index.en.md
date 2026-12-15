@@ -11,6 +11,8 @@ education:
 awards:
   - name: Award for Outstanding Overseas Study Elite
     details: September 2024 (USD 6,000)
+  - name: AISSC HDR Award
+    year: 2024
   - name: RMIT Research Stipend Scholarships
     details: Doctoral scholarship
     year: 2023

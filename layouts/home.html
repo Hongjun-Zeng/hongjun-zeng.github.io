@@ -40,7 +40,10 @@
   <ul class="cv-list">
     {{ range . }}
     <li>
-      <div><strong>{{ .name }}</strong><div class="cv-detail">{{ .details }}</div></div>
+      <div>
+        <strong>{{ .name }}</strong>
+        {{ with .details }}<div class="cv-detail">{{ . }}</div>{{ end }}
+      </div>
       {{ with .year }}<time class="cv-date" datetime="{{ . }}">{{ . }}</time>{{ end }}
     </li>
     {{ end }}
