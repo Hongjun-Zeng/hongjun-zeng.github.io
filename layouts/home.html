@@ -9,7 +9,6 @@
     <p><a class="email" href="mailto:{{ $p.email }}">{{ $p.email }}</a></p>
   </div>
   <nav class="links profile-links" aria-label="{{ cond $zh "个人主页链接" "Profile links" }}">
-    <a href="/files/CV_Hongjun_Zeng.pdf" download>{{ cond $zh "简历（PDF）" "CV (PDF)" }}</a>
     <a href="{{ $p.google_scholar }}">Google Scholar</a>
     <a href="{{ $p.orcid }}">ORCID</a>
     <a href="{{ index $p (print "faculty_page_" $lang) }}">{{ cond $zh "学院主页" "Faculty page" }}</a>

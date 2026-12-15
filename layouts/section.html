@@ -6,7 +6,6 @@
   <h1>{{ .Title }}</h1>
   <nav class="links" aria-label="{{ cond $zh "研究页导航" "Research page navigation" }}">
     <a href="{{ .Site.Home.RelPermalink }}">{{ if $zh }}曾泓竣主页{{ else }}Hongjun Zeng’s homepage{{ end }}</a>
-    <a href="/files/CV_Hongjun_Zeng.pdf" download>{{ cond $zh "简历（PDF）" "CV (PDF)" }}</a>
     <a href="#grants">{{ cond $zh "科研项目" "Research grants" }}</a>
     {{ range .Translations }}<a class="language" href="{{ .RelPermalink }}" lang="{{ .Site.Language.Locale }}" hreflang="{{ .Site.Language.Locale }}">{{ .Site.Language.Label }}</a>{{ end }}
   </nav>
