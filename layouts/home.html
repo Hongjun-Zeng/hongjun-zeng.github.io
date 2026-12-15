@@ -21,6 +21,32 @@
   <h2 id="about">{{ cond $zh "个人简介" "About me" }}</h2>
   <div class="biography">{{ .Content }}</div>
 </section>
+{{ with .Params.education }}
+<section aria-labelledby="education">
+  <h2 id="education">Education background</h2>
+  <ul class="cv-list">
+    {{ range . }}
+    <li>
+      <div><strong>{{ .degree }}</strong>, {{ .university }}, {{ .location }}</div>
+      <span class="cv-date">{{ .dates }}</span>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ with .Params.awards }}
+<section aria-labelledby="awards">
+  <h2 id="awards">Awards and honors</h2>
+  <ul class="cv-list">
+    {{ range . }}
+    <li>
+      <div><strong>{{ .name }}</strong><div class="cv-detail">{{ .details }}</div></div>
+      <time class="cv-date" datetime="{{ .year }}">{{ .year }}</time>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
 <section aria-labelledby="interests">
   <h2 id="interests">{{ cond $zh "研究方向" "Research interests" }}</h2>
   <p>{{ delimit (index hugo.Data.research_interests $lang) (cond $zh "、" ", ") }}{{ cond $zh "。" "." }}</p>

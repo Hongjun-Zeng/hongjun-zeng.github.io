@@ -30,6 +30,12 @@ ul { padding-inline-start: 1.45em; }
 .links { font-size: 15px; line-height: 1.7; }
 .links a { display: inline-block; }
 .links a + a::before { display: inline-block; content: "·"; color: #636b73; padding: 0 .5em 0 .25em; }
+.cv-list { list-style: none; padding: 0; }
+.cv-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 0 20px; }
+.cv-list li + li { margin-top: 8px; }
+.cv-list strong { font-weight: 600; }
+.cv-date, .cv-detail { color: #474f55; font-size: 15px; }
+.cv-date { flex-shrink: 0; font-variant-numeric: tabular-nums; }
 .papers > li { margin-bottom: 12px; }
 .paper-title { font-weight: 500; }
 .citation { margin-top: 1px; font-size: 15px; }
@@ -52,5 +58,7 @@ ul { padding-inline-start: 1.45em; }
   .profile-links { margin-top: 2px; }
   .links a { min-height: 27px; padding-block: 1px; }
   h2 { font-size: 20px; margin-top: 21px; }
-  .citation { font-size: 14px; }
+  #education + .cv-list li { flex-direction: column; }
+  .cv-list li { column-gap: 12px; }
+  .cv-date, .cv-detail, .citation { font-size: 14px; }
 }
