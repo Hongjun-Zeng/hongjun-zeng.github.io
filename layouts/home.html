@@ -10,6 +10,7 @@
   </div>
   <nav class="links profile-links" aria-label="{{ cond $zh "个人主页链接" "Profile links" }}">
     <a href="{{ $p.google_scholar }}">Google Scholar</a>
+    <a href="{{ $p.researchgate }}">ResearchGate</a>
     <a href="{{ $p.orcid }}">ORCID</a>
     <a href="{{ index $p (print "faculty_page_" $lang) }}">{{ cond $zh "学院主页" "Faculty page" }}</a>
     {{ with .Site.GetPage "/research" }}<a href="{{ .RelPermalink }}">{{ cond $zh "研究成果" "Research" }}</a>{{ end }}
