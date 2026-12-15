@@ -3,11 +3,11 @@ education:
   - degree: PhD in Finance
     university: RMIT University
     location: Melbourne, Australia
-    dates: April 2021 – February 2025
+    dates: 2021–2025
   - degree: Bachelor of Finance
     university: Guangxi University
     location: Nanning, China
-    dates: September 2015 – March 2020
+    dates: 2015–2020
 awards:
   - name: Award for Outstanding Overseas Study Elite
     details: China Scholarship Council (CSC) · September 2024 (USD 6,000)
