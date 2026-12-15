@@ -24,32 +24,6 @@
     "display_order": 1
   },
   {
-    "id": "R032",
-    "title": "From nature to freight: quantile and time-frequency evidence on biodiversity-shipping market linkages",
-    "authors": [
-      "Hongjun Zeng",
-      "Le Yu",
-      "Xue Lei",
-      "Shenglin Ma"
-    ],
-    "journal": "International Journal of Shipping and Transport Logistics",
-    "year": null,
-    "volume": "",
-    "issue": "",
-    "pages_or_article": "",
-    "published_online": null,
-    "doi": "10.1504/ijstl.2026.10081174",
-    "url": "https://www.inderscience.com/info/ingeneral/forthcoming.php?jcode=ijstl",
-    "status": "forthcoming",
-    "note": "Publisher lists this paper as forthcoming.",
-    "display_year": 2027,
-    "authorship_group": 2,
-    "first_authorship": "first",
-    "corresponding_authorship": null,
-    "ajg_2024": 1,
-    "display_order": 2
-  },
-  {
     "id": "R021",
     "title": "Forecasting FinTech stock index under multiple market uncertainties",
     "authors": [
@@ -72,7 +46,7 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 3,
+    "display_order": 2,
     "featured": {
       "heading_zh": "多重市场不确定性下的金融科技股票指数预测",
       "heading_en": "Forecasting FinTech stock index under multiple market uncertainties",
@@ -104,7 +78,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 3,
-    "display_order": 4,
+    "display_order": 3,
     "featured": {
       "heading_zh": "从校园到董事会：校友网络如何影响企业漂绿",
       "heading_en": "From campus to boardroom: how alumni networks impact corporate greenwashing",
@@ -145,7 +119,7 @@
     "first_authorship": "equal first",
     "corresponding_authorship": true,
     "ajg_2024": 3,
-    "display_order": 5
+    "display_order": 4
   },
   {
     "id": "R005",
@@ -170,7 +144,7 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 6,
+    "display_order": 5,
     "featured": {
       "heading_zh": "温室气体排放与清洁能源市场之间的风险传导",
       "heading_en": "Risk transmission between greenhouse gas emissions and clean energy market",
@@ -200,7 +174,7 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 3,
-    "display_order": 7,
+    "display_order": 6,
     "featured": {
       "heading_zh": "生物多样性风险对美国农产品期货市场的影响",
       "heading_en": "The Impact of Biodiversity Risk on US Agricultural Futures Markets",
@@ -231,7 +205,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 8
+    "display_order": 7
   },
   {
     "id": "R027",
@@ -254,7 +228,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 9
+    "display_order": 8
   },
   {
     "id": "R001",
@@ -277,7 +251,7 @@
     "first_authorship": "first",
     "corresponding_authorship": null,
     "ajg_2024": 2,
-    "display_order": 10
+    "display_order": 9
   },
   {
     "id": "R094",
@@ -302,6 +276,31 @@
     "first_authorship": "first",
     "corresponding_authorship": false,
     "ajg_2024": 2,
+    "display_order": 10
+  },
+  {
+    "id": "R032",
+    "title": "From nature to freight: quantile and time-frequency evidence on biodiversity-shipping market linkages",
+    "authors": [
+      "Hongjun Zeng",
+      "Le Yu",
+      "Xue Lei",
+      "Shenglin Ma"
+    ],
+    "journal": "International Journal of Shipping and Transport Logistics",
+    "year": 2026,
+    "volume": "23",
+    "issue": "3",
+    "pages_or_article": "281-318",
+    "published_online": "2026-12-08",
+    "doi": "10.1504/ijstl.2026.158002",
+    "url": "https://doi.org/10.1504/ijstl.2026.158002",
+    "status": "published",
+    "display_year": 2026,
+    "authorship_group": 2,
+    "first_authorship": "first",
+    "corresponding_authorship": null,
+    "ajg_2024": 1,
     "display_order": 11
   },
   {
