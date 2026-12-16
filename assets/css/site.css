@@ -39,11 +39,9 @@ ul { padding-inline-start: 1.45em; }
 .papers > li { margin-bottom: 12px; }
 .paper-title { font-weight: 500; }
 .citation { margin-top: 1px; font-size: 15px; }
-.citation strong { font-weight: 650; }
+.coauthors { color: #474f55; font-size: .94em; }
 .article-link { white-space: nowrap; }
-.note, .role, .work-summary { font-size: 14px; }
-.note, .work-summary { margin-top: 2px; }
-.role { color: #474f55; }
+.note, .work-summary { font-size: 14px; margin-top: 2px; }
 .grant-list li + li { margin-top: 6px; }
 .research-header h1 { margin-bottom: 5px; }
 .back { margin-top: 25px; font-size: 15px; }
