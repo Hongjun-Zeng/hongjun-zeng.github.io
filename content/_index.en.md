@@ -1,6 +1,6 @@
 ---
 education:
-  - degree: PhD in Finance
+  - degree: PhD
     university: RMIT University
     location: Melbourne, Australia
     dates: 2021–2025
