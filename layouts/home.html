@@ -35,6 +35,20 @@
   </ul>
 </section>
 {{ end }}
+<section aria-labelledby="interests">
+  <h2 id="interests">{{ cond $zh "研究方向" "Research interests" }}</h2>
+  <p>{{ delimit (index hugo.Data.research_interests $lang) (cond $zh "、" ", ") }}{{ cond $zh "。" "." }}</p>
+</section>
+<section aria-labelledby="selected">
+  <h2 id="selected">{{ cond $zh "代表作" "Selected publications" }}</h2>
+  <ul class="papers">
+    {{ range sort (where hugo.Data.publications "featured.order" "!=" nil) "featured.order" }}
+      {{ partial "paper.html" (dict "paper" . "lang" $lang "home" true) }}
+    {{ end }}
+  </ul>
+  {{ with .Site.GetPage "/research" }}<p><a class="all-works" href="{{ .RelPermalink }}#publications">{{ cond $zh "查看全部论文" "Full list of publications" }}</a></p>{{ end }}
+</section>
+{{ partial "grants.html" . }}
 {{ with .Params.awards }}
 <section aria-labelledby="awards">
   <h2 id="awards">Awards and honors</h2>
@@ -51,18 +65,4 @@
   </ul>
 </section>
 {{ end }}
-<section aria-labelledby="interests">
-  <h2 id="interests">{{ cond $zh "研究方向" "Research interests" }}</h2>
-  <p>{{ delimit (index hugo.Data.research_interests $lang) (cond $zh "、" ", ") }}{{ cond $zh "。" "." }}</p>
-</section>
-<section aria-labelledby="selected">
-  <h2 id="selected">{{ cond $zh "代表作" "Selected publications" }}</h2>
-  <ul class="papers">
-    {{ range sort (where hugo.Data.publications "featured.order" "!=" nil) "featured.order" }}
-      {{ partial "paper.html" (dict "paper" . "lang" $lang "home" true) }}
-    {{ end }}
-  </ul>
-  {{ with .Site.GetPage "/research" }}<p><a class="all-works" href="{{ .RelPermalink }}#publications">{{ cond $zh "查看全部论文" "Full list of publications" }}</a></p>{{ end }}
-</section>
-{{ partial "grants.html" . }}
 {{ end }}
